@@ -1,1 +1,11 @@
-# Cybersecurity_Notes
+Folder structure:
+
+Cybersecurity/
+│
+├── Roadmap/
+├── Certificates/
+├── Reports/
+├── Screenshots/
+├── Resume/
+├── Labs/
+└── Notes-PDF/
